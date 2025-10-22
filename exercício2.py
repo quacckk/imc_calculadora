@@ -1,0 +1,5 @@
+nome =  input('Digite seu nome: ')
+altura = float(input('Digite sua altura em metros: '))
+peso = float(input('Digite seu peso em Kgs: '))
+imc = peso / (altura ** 2)
+print("{} , seu imc foi de {}".format(nome,imc))
